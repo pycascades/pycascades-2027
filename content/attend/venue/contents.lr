@@ -18,11 +18,15 @@ body:
   </p>
 </div>
 
-Our location for PyCascades 2027 is Alder Auditorium (inside Alder Hall) located on the West Campus of the University of Washington in Seattle, WA.
+<p></p>
+<p>Our location for PyCascades 2027 is Alder Auditorium (inside Alder Hall) located on the West Campus of the University of Washington in Seattle, WA.
+</p>
 
 Around the campus, the [University District](https://www.visitseattle.org/neighborhoods/university-district/) is shaped by the youthful energy of the students calling this part of Seattle their home. The abundance of coffee shops, pubs, and restaurants reflects the vibrant activity of the area.
 
 ---
-sort_index: 0
+sort_index: 3
 ---
-_hidden: yes
+_hidden: no
+---
+render_child_links: yes
