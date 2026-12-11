@@ -4,23 +4,35 @@ title: About Our Venue
 ---
 show_in_menu: no
 ---
-body: 
+body:
+
 ### Address 
 <div class="h-card">
   <p class="p-adr h-adr">
-    <span class="p-name">SFU Harbour Centre</span><br>
-    <span class="p-street-address">515 W Hastings St</span><br>
-    <span class="p-locality">Vancouver</span>
-    <span class="p-region">BC</span>
-    <span class="p-postal-code">V6B 5K3</span>
-    <span class="p-country-name">Canada</span>
+    <span class="p-name">Alder Auditorium (inside Alder Hall) on the University of Washington's West Campus</span><br>
+    <span class="p-street-address">1045 NE Campus Parkway</span><br>
+    <span class="p-locality">Seattle</span>
+    <span class="p-region">WA</span>
+    <span class="p-postal-code">98105</span>
+    <span class="p-country-name">United States</span>
   </p>
 </div>
 
-## Getting There
+Our location for PyCascades 2027 is Alder Auditorium (inside Alder Hall) located on the West Campus of the University of Washington in Seattle, WA.
+
+Around the campus, the [University District](https://www.visitseattle.org/neighborhoods/university-district/) is shaped by the youthful energy of the students calling this part of Seattle their home. The abundance of coffee shops, pubs, and restaurants reflects the vibrant activity of the area.
+
+<!-- still need to edit below -->
+<! --
+## Getting Here
+All information listed below is also available (in multiple and detailed pages) on the [University of Washington's Transportation Services page] (https://transportation.uw.edu/getting-here/)
 
 ### Public Transit
-Major public transit lines, the SeaBus, SkyTrain and WestCoast Express terminate at Waterfront Station, located in the historic CP Rail Station on Cordova Street, opposite Simon Fraser University at Harbour Centre. Transit schedules can be found at www.translink.ca. The Centre is also within easy walking distance of all street buses with a terminus in downtown Vancouver.
+With two light rail stations and more than 60 bus routes serving the University District, it's easy to get to the [University of Washington](https://www.soundtransit.org/ride-with-us/stops-stations/university-washington-station) by bus or train. On Link light rail, the University of Washington Station is on the southeast side of campus, near Husky Stadium and UW Medical Center - Montlake. 
+
+The U District Station is on the northwest side, near the UW Tower and the Burke Museum. For an interactive map showing bus stops on and around campus, see [Bus stops & light rail](https://transportation.uw.edu/maps/bus-stops-light-rail) 
+[Source University of Washington](https://transportation.uw.edu/getting-here/transit) 
+
 
 ### Driving from Vancouver International Airport (YVR)
 From the airport, proceed north along the Arthur Laing Bridge to Granville Street. Head north on Granville Street into downtown Vancouver. After crossing the Granville Street Bridge, take the Seymour Street exit and continue north on Seymour until Hastings. Harbour Centre is located on Hastings Street, between Seymour and Richards.
@@ -31,7 +43,7 @@ Public parking is available at many locations near the Centre. Street parking is
 ### Hotels
 There are a large number of hotels in the downtown area within walking distance of the Harbour Centre. The Centre is located close to all forms of public transit so hotels outside of the downtown core are a viable option as well.
 
-[Here is a list of hotels near the Harbour Centre](https://www.google.com/maps/search/hotels/@49.2846728,-123.1138545,17z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI2MDEwNy4wIKXMDSoKLDEwMDc5MjA3MUgBUAM%3D).
+[Here is a list of hotels near the Harbour Centre](https://www.google.com/maps/search/hotels/@49.2846728,-123.1138545,17z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI2MDEwNy4wIKXMDSoKLDEwMDc5MjA3MUgBUAM%3D). -->
 
 ---
 sort_index: 0
