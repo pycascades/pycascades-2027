@@ -2,7 +2,7 @@ _model: page
 ---
 title: About Our Venue
 ---
-show_in_menu: no
+show_in_menu: yes
 ---
 body:
 
@@ -21,29 +21,6 @@ body:
 Our location for PyCascades 2027 is Alder Auditorium (inside Alder Hall) located on the West Campus of the University of Washington in Seattle, WA.
 
 Around the campus, the [University District](https://www.visitseattle.org/neighborhoods/university-district/) is shaped by the youthful energy of the students calling this part of Seattle their home. The abundance of coffee shops, pubs, and restaurants reflects the vibrant activity of the area.
-
-<!-- still need to edit below -->
-<! --
-## Getting Here
-All information listed below is also available (in multiple and detailed pages) on the [University of Washington's Transportation Services page] (https://transportation.uw.edu/getting-here/)
-
-### Public Transit
-With two light rail stations and more than 60 bus routes serving the University District, it's easy to get to the [University of Washington](https://www.soundtransit.org/ride-with-us/stops-stations/university-washington-station) by bus or train. On Link light rail, the University of Washington Station is on the southeast side of campus, near Husky Stadium and UW Medical Center - Montlake. 
-
-The U District Station is on the northwest side, near the UW Tower and the Burke Museum. For an interactive map showing bus stops on and around campus, see [Bus stops & light rail](https://transportation.uw.edu/maps/bus-stops-light-rail) 
-[Source University of Washington](https://transportation.uw.edu/getting-here/transit) 
-
-
-### Driving from Vancouver International Airport (YVR)
-From the airport, proceed north along the Arthur Laing Bridge to Granville Street. Head north on Granville Street into downtown Vancouver. After crossing the Granville Street Bridge, take the Seymour Street exit and continue north on Seymour until Hastings. Harbour Centre is located on Hastings Street, between Seymour and Richards.
-
-### Parking
-Public parking is available at many locations near the Centre. Street parking is free after 10 pm. The closest parking lot is at 400 West Cordova Street. Here is a list of [impark lots nearby](https://lots.impark.com/IMP/en?latlng=49.28432512044114,-123.11095830783042&zoom=17#).
-
-### Hotels
-There are a large number of hotels in the downtown area within walking distance of the Harbour Centre. The Centre is located close to all forms of public transit so hotels outside of the downtown core are a viable option as well.
-
-[Here is a list of hotels near the Harbour Centre](https://www.google.com/maps/search/hotels/@49.2846728,-123.1138545,17z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI2MDEwNy4wIKXMDSoKLDEwMDc5MjA3MUgBUAM%3D). -->
 
 ---
 sort_index: 0
