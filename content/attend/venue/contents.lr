@@ -6,7 +6,7 @@ show_in_menu: yes
 ---
 body:
 
-### Address 
+## Address 
 <div class="h-card">
   <p class="p-adr h-adr">
     <span class="p-name">Alder Auditorium (inside Alder Hall) on the University of Washington's West Campus</span><br>
@@ -19,10 +19,9 @@ body:
 </div>
 
 <p></p>
-<p>Our location for PyCascades 2027 is Alder Auditorium (inside Alder Hall) located on the West Campus of the University of Washington in Seattle, WA.
-</p>
-
+<p>
 Around the campus, the [University District](https://www.visitseattle.org/neighborhoods/university-district/) is shaped by the youthful energy of the students calling this part of Seattle their home. The abundance of coffee shops, pubs, and restaurants reflects the vibrant activity of the area.
+</p>
 
 ---
 sort_index: 3
